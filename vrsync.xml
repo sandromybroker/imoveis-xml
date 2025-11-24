@@ -1,0 +1,1720 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ListingDataFeed xmlns="http://www.vivareal.com/schemas/1.0/VRSync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.vivareal.com/schemas/1.0/VRSync http://xml.vivareal.com/vrsync.xsd">
+  <Header>
+    <Provider>Desenvolvedor do Feed</Provider>
+    <Email>desenvolvefeed@feed.com.br</Email>
+    <ContactName>Nome do Cliente</ContactName>
+    <PublishDate>2025-11-22T18:01:52</PublishDate>
+    <Telephone>11-3450 4646</Telephone>
+    </Header>
+  <Listings>
+    <Listing>
+      <ListingID>U-0028874</ListingID>
+      <Title>Casa</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Home</PropertyType>
+        <ListPrice currency="BRL">650000</ListPrice>
+        <LivingArea unit="square metres">125180</LivingArea>
+        <Bathrooms>3</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>2</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Casa à venda no Setor 3 Marias, em um lote de 180 m² com 125 m² de construção, oferecendo conforto, modernidade e excelente aproveitamento de espaço. O imóvel conta com três suítes, sendo duas suítes americanas, lavabo, sala com pé-direito duplo e integração total com a cozinha, que possui duas pias. É completa em armários e guarda-roupas, pintura recente e cortinas novas sob medida na sala e na suíte. Além disso, dispõe de garagem para dois carros e corredor lateral. Uma casa pronta para morar, com acabamento impecável e ambientes funcionais.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="QD">São Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua las Velas</Address>
+        <StreetNumber>18</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715636/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715637/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715638/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715608/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715609/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715611/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715612/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715618/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715621/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715623/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715610/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715613/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715614/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715615/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715616/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715617/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715619/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715620/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715622/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715624/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715625/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715626/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715627/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715628/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715629/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715630/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715631/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715632/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715633/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715634/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715635/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715636/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715637/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715638/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715608/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715609/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715611/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715610/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715613/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715614/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715615/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715616/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715617/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715619/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715620/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715622/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715624/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715625/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715626/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715627/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715628/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715629/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715630/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715631/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715632/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715633/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715634/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715635/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715636/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715637/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715638/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715608/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715609/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715611/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715612/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715618/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715621/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028874/crop/715623/1240/960/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028871</ListingID>
+      <Title>Imóvel Comercial</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Commercial / Building</PropertyType>
+        <ListPrice currency="BRL">915000</ListPrice>
+        <LivingArea unit="square metres">288854</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Garage type="Parking Space">4</Garage>
+        <Description>Casa comercial à venda no Jardim América, em um terreno de 455 m² e 288,85 m² de construção, oferecendo estrutura completa para empresas que buscam conforto e funcionalidade. O imóvel conta com quatro escritórios, sendo dois com banheiro privativo, além de dois banheiros sociais, duas salas amplas, cozinha com armários e área de serviço. Para maior praticidade e bem-estar, possui também varanda, churrasqueira, quintal e estacionamento frontal para até quatro veículos. Uma oportunidade ideal para negócios que desejam espaço, localização estratégica e excelente infraestrutura.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="QD">São Paulo</State>
+        <City>São Paulo</City>
+        <Neighborhood>Jardim América</Neighborhood>
+        <Address>Rua C229</Address>
+        <StreetNumber>229</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715528/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715529/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715530/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715505/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715508/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715509/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715522/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715526/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715515/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715519/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715506/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715507/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715510/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715511/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715512/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715513/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715514/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715516/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715517/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715518/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715520/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715521/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715523/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715524/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715525/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715527/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715528/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715529/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715530/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715505/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715508/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715509/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715506/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715507/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715510/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715511/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715512/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715513/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715514/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715516/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715517/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715518/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715520/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715521/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715523/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715524/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715525/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715527/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715528/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715529/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715530/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715505/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715508/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715509/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715522/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715526/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715515/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028871/crop/715519/1240/960/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028864</ListingID>
+      <Title>Torre Di Lourenzzo</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">780000</ListPrice>
+        <LivingArea unit="square metres">11</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Localizado do alto do Setor Bueno, o Torre Di Lourenzzo se encontra na região mais nobre da cidade, com a maior e melhor rede de conveniências. Um 03 suítes + office com 116 m², uma ampla sala para três ambientes, cozinha ampla, ventilada e com banheiro de empregada. Custo benefício excelente, vale a pena visitar. Sacada foi integrada a sala. Predio possui quadra, piscinas adulto e infantil, brinquedoteca, gourmet, salão de festas, churrasqueira, academia e playground.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <StreetNumber>4</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715280/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715281/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715283/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715300/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715288/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715287/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715286/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715282/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715284/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715285/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715297/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715278/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715299/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715298/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715301/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715294/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715279/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715280/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715281/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715283/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715300/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715288/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715287/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715297/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715278/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715299/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715298/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715301/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715294/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715279/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715280/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715281/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715283/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715300/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715288/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715287/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715286/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715282/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715284/1240/960/6/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028864/crop/715285/1240/960/6/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028863</ListingID>
+      <Title>Pontal Ecolife Bueno</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">570000</ListPrice>
+        <LivingArea unit="square metres">591770</LivingArea>
+        <Bathrooms>3</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">1</Garage>
+        <Description>Apartamento 2 quartos (1 suíte) à venda no Setor Bueno – Pontal Ecolife Bueno Apartamento com 59m², sendo 2 quartos e 1 suíte, no Pontal Ecolife Bueno. Unidade com armários planejados em todos os cômodos, cozinha equipada com cooktop e forno, sol passante e 1 vaga de garagem. Condomínio com lazer completo e ótima localização no Setor Bueno, próximo ao Orium, supermercados, escolas e serviços. Edifício com 9 anos de construção. Excelente opção para morar ou investir em uma das regiões mais valorizadas de Goiânia..</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua t 28</Address>
+        <StreetNumber>28</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715260/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715261/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715262/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715235/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715236/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715237/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715238/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715239/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715240/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715241/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715242/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715243/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715244/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715245/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715246/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715247/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715248/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715249/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715250/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715251/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715252/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715254/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715255/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715256/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715257/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715258/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715259/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715260/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715261/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715262/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715235/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715236/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715237/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715242/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715243/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715244/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715245/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715246/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715247/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715248/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715249/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715250/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715251/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715252/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715254/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715255/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715256/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715257/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715258/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715259/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715260/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715261/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715262/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715235/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715236/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715237/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715238/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715239/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715240/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028863/crop/715241/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028856</ListingID>
+      <Title>Ilha bela</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">390000</ListPrice>
+        <LivingArea unit="square metres">78</LivingArea>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">1</Garage>
+        <Description>Edifício ILHA BELA , Setor Oeste: Apartamento Espaçoso ao Lado da Praça Tamandaré! Descubra este apartamento encantador no Condomínio ILHA BELA , localizado no coração do Setor Oeste, em Goiânia! Com 78m² de área privativa, este apartamento no 4º andar oferece um ambiente arejado e iluminado, perfeito para você e sua família. Desfrute de 3 quartos, incluindo uma suíte aconchegante, além de um banheiro social. A sala espaçosa e a cozinha funcional proporcionam o cenário ideal para momentos inesquecíveis. A área de serviço otimiza o seu dia a dia. Este apartamento conta com armários planejados e um elevador social , garantindo praticidade e conforto. Sua vaga de garagem coberta oferece segurança e comodidade. Possui uma entrada social e também de serviço , oferendo ainda mais conforto. O Condomínio ILHA BELA , conhecido por sua impecável manutenção e limpeza, está estrategicamente localizado ao lado da Praça Tamandaré, cercado por bancos, lojas e grandes supermercados. Saboreie a conveniência de estar ao lado do famoso Biscoito Pereira e aproveite tudo que o Setor Oeste tem a oferecer!</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua 3</Address>
+        <StreetNumber>3</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715199/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715197/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715198/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715203/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715179/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715178/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715180/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715188/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715191/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715194/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715195/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715181/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715183/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715182/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715186/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715192/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715187/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715184/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715199/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715197/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715198/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715203/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715179/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715178/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715195/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715181/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715183/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715182/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715186/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715192/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715187/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715184/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715199/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715197/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715198/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715203/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715179/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715178/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715180/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715188/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715191/1240/960/1242/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028856/crop/715194/1240/960/1242/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028854</ListingID>
+      <Title>Prime Bueno</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">950000</ListPrice>
+        <LivingArea unit="square metres">99</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Andar alto 1602 Área privativa 99,28 m° Posição do sol Poente 3 suítes sendo uma master e 2 com banheiro americano Sala e cozinha integradas com pequena area de serviço Lavabo. Área de lazer completa com piscina, salão de festas, academia. Portaria 24 horas 2 vagas de garagem Elevador social Elevador de serviço</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua t 50</Address>
+        <StreetNumber>50</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715010/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715011/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715012/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714996/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714997/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714998/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714999/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715000/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715001/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715002/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715003/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715004/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715005/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715006/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715007/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715008/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715009/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715010/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715011/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715012/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714996/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714997/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714998/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715003/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715004/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715005/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715006/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715007/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715008/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715009/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715010/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715011/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715012/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714996/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714997/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714998/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/714999/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715000/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715001/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028854/crop/715002/1240/960/841/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028853</ListingID>
+      <Title>Eurohouse</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Condo</PropertyType>
+        <ListPrice currency="BRL">1200000</ListPrice>
+        <LivingArea unit="square metres">156</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Sobrado no Condomínio EuroHouse Conforto, Elegância e Localização Privilegiada Se você busca um sobrado em condomínio fechado, bem planejado, espaçoso, repleto em armários, espaço verde, ducha e até um ofurô para relaxar, te apresento o Eurohouse. Esse condomínio surpreende pelo que ele oferece. Uma característica importante desse condomínio é sua perfeita localização e acessibilidade. Em menos de 3 minutos é possível chegar na BR 153, Faculdades e shopping center. Outra via de acesso rápido é a GO 020 passando pelo Centro Cultural Oscar Niemeyer. Esse imóvel vai te surpreender. São 156,32 m² de área construída, fachada neoclássica, marcenaria diferenciada em todos os ambientes com acabamento fino nos puxadores e muito espelho por todos os lados. O piso inferior possui o teto rebaixado em gesso e um projeto luminotécnico moderno com luminárias embutidas e lustres. É constituído por uma sala 2 ambientes (jantar e TV); A cozinha é americana, em acabamento fino, decorada e repleta de armários. A bancada possui espaço para 4 cadeiras proporcionando lanches rápidos, evitando sujeira na mesa da sala ou até mesmo proporcionando aquela boa conversa entre o casal ou amigos enquanto preparam o almoço ou jantar; A área de serviço é um charme. Totalmente privativa, com corredor de duplo acesso, tanto pela garagem quanto pelos fundos, muito ventilada favorecendo uma secagem rápida das roupas no varal e rica em armários. O imóvel conta também com um espaço ao ar livre muito convidativo para descansar em uma espreguiçadeira e relaxar no ofurô. O piso superior é composto por um hall, 3 suítes plenas bem espaçosas sendo todas com armários. A suíte master possui duas duchas, um closet amplo e bem iluminado, muito espelho e até frigobar proporcionando o máximo conforto e praticidade. Isso evita que você precise ir até a cozinha para beber água ou buscar aquele champanhe para tomar a dois. Todas as suítes possuem acabamento moderno com louças e pedras que junto a marcenaria formam uma combinação sofisticada e elegante. A garagem é coberta e possui 2 vagas. O condomínio conta com piscina adulto com borda infinita, piscina infantil, sauna, espaço gourmet, playground, academia, salão de festas, espaço de convivência, quadra poliesportiva, áreas verdes e pequenas praças que suavizam o clima e proporcionam ao empreendimento um belíssimo cenário, valorizando o residencial e somando requinte à obra, além de disponibilizar segurança e monitoramento 24 horas. Está localizado no Parque das Laranjeiras, uma região tranquila, agradável e muito bem servida por bons bares, restaurantes e tudo que você precisa. Se você está à procura de um lugar próximo a faculdades, shopping Flamboyant, autódromo e ainda ter muito conforto, essa é uma excelente oportunidade.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua B6a</Address>
+        <StreetNumber>6</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714984/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714985/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714986/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714956/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714957/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714958/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714959/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714960/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714961/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714962/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714963/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714964/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714965/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714966/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714967/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714968/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714969/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714970/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714971/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714972/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714973/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714974/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714975/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714976/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714977/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714978/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714979/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714980/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714981/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714982/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714983/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714984/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714985/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714986/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714956/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714957/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714958/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714963/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714964/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714965/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714966/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714967/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714968/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714969/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714970/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714971/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714972/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714973/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714974/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714975/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714976/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714977/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714978/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714979/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714980/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714981/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714982/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714983/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714984/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714985/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714986/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714956/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714957/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714958/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714959/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714960/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714961/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028853/crop/714962/1240/960/3/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028847</ListingID>
+      <Title>Panoramic Residence</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">705000</ListPrice>
+        <LivingArea unit="square metres">92</LivingArea>
+        <Bathrooms>6</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Residencial Panoramic Apartamento exclusivo, com duas vagas de garagem e escaninho. Localizado no 11º andar, oferece 92 m² muito bem distribuídos, posição solar nascente e uma vista livre e exclusiva que transforma cada dia em um convite ao bem-estar. O imóvel conta com três suítes, sendo duas no estilo americana, garantindo praticidade, conforto e uma planta inteligente para quem valoriza funcionalidade sem abrir mão da privacidade. Pensado para quem busca qualidade de vida, o residencial possui apenas uma torre e um lazer completo, com piscina aquecida, sauna, academia, salão de festas, salão de jogos e minimercado. Situado no setor Leste Universitário, você estará cercado por hipermercados, clínicas e centros de saúde, universidades, praça, farmácias e o privilégio de estar de fácil acesso a BR-153 e a Marginal Botafogo. A oportunidade é agora ! Agende sua visita!</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua 261</Address>
+        <StreetNumber>261</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714827/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714828/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714829/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714803/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714804/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714805/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714806/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714807/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714808/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714809/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714810/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714811/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714812/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714813/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714814/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714815/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714816/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714817/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714818/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714819/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714820/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714821/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714822/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714823/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714824/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714825/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714826/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714827/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714828/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714829/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714803/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714804/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714805/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714810/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714811/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714812/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714813/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714814/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714815/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714816/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714817/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714818/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714819/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714820/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714821/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714822/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714823/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714824/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714825/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714826/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714827/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714828/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714829/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714803/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714804/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714805/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714806/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714807/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714808/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028847/crop/714809/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028843</ListingID>
+      <Title>Jardins Paris</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Condo</PropertyType>
+        <ListPrice currency="BRL">7000000</ListPrice>
+        <LivingArea unit="square metres">51205928</LivingArea>
+        <Bathrooms>7</Bathrooms>
+        <Bedrooms>4</Bedrooms>
+        <Suites>4</Suites>
+        <Garage type="Parking Space">3</Garage>
+        <Description>Sobrado de Esquina no Jardins Paris Piscina, contendo filtro Jacuzzi e motores independentes, sendo uma para o sistema de filtragem, outro para a hidromassagem e o terceiro para circulação do aquecimento solar. O funcionamento do filtro é automático e programável. Cascata de alta vazão, embutida na parte frontal externa da sauna. Sauna interligada com a piscina, equipada com gerador Sodramar, com temperatura regulável no ambiente externo da sauna. Sistema de irrigação Hunter, atendendo toda área verde (interna e externa) e horta, funcionando automaticamente, inclusive com sistema pluviométrico (desliga a irrigação em caso de chuva) comandado por equipamento programador. Alimentado por poço semi-artesiano de funcionamento automático, com comando por boias de superfície e de profundidade. Sistema de PABX Intelbrás, 4 troncos e 25 ramais. Rede lógica (com modens e um wi-fi) e de TV em todos os ambientes internos. Espaço gourmet com cooktop de quatro bocas, forno de pizza e churrasqueira equipada com turbo exaustor instalado na extremidade superior da chaminé. Trituradores de alimentos na cozinha e no espaço gourmet Elevador tipo cápsula, com capacidade para três pessoas. Sistema eletrônico de proteção contra curtos circuitos, instalado nos quadros de comando Para-raios em dois sistemas: convencional e gaiola de “Faradey” com 6 pontos de aterramento. Antenas de TV – Sky e Coletiva – com todos os cabos disponíveis no home teather e na suíte do casal. Nos demais cômodos somente antena coletiva. Sistema de som integrado com as Tvs, com autofalantes no home e na varanda. 7 (sete) aparelhos de ar-condicionado, tipo Split, instalados em todos os quartos e escritório, Ambientes: Piso térreo – Todo em granito, inclusive grande varanda e churrasqueira gourmet. Cozinha integrada por ampla janela, à churrasqueira e forno de lenha. Copa Dependência completa de empregada. Lavanderia e área de serviços internas. Suíte auxiliar e escritório. Ampla sala intima e home Theather. Hall de acesso à escada e às salas. Ampla de sala de visitas e de jantar, interligadas com a varanda. Pequena copa e banheiro social. Elevador tipo cápsula. Piso superior - Todo em cerâmica de primeira qualidade. Suíte master, amplo closet e banheiro. Duas suítes auxiliares, uma delas com c=vistas para a rua, som sacada. Acesso direto às instalações de água quente e fria, por uma das suítes. Ampla varanda na suíte master com vista para o quintal, piscina e sauna. Área externa – Conjunto de apoio à sauna e piscina, contendo ampla sala e banheiro completo. Acesso à piscina pela própria sauna. Linda cascata. Dimensões, segundo IPTU: Lote de esquina: 928,17m2 + área verde Área Edificada: 512,85m2</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua B16</Address>
+        <StreetNumber>16</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714692/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714693/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714694/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714682/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714683/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714684/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714685/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714686/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714687/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714688/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714689/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714690/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714691/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714692/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714693/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714694/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714682/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714683/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714684/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714689/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714690/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714691/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714692/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714693/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714694/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714682/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714683/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714684/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714685/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714686/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714687/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028843/crop/714688/1240/960/3/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028842</ListingID>
+      <Title>Sobrado</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Sobrado</PropertyType>
+        <ListPrice currency="BRL">1410000</ListPrice>
+        <LivingArea unit="square metres">16289141</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>4</Bedrooms>
+        <Suites>2</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Este sobrado localizado na Avenida T-1 oferece 141,25 m² de lote e 162,89 m² de construção, reunindo excelente localização, funcionalidade e a vantagem de uma renda extra. No pavimento inferior, conta com uma sala comercial que hoje gera R$ 2.300,00 mensais, garagem para dois veículos (um coberto e um descoberto), sala de estar, lavabo, copa americana integrada à cozinha, uma suíte com banheira, despensa, área de churrasco e área de serviço. No pavimento superior, dispõe de três quartos, sendo uma suíte, banheiro social, sala e um terraço, proporcionando conforto e espaços bem distribuídos para toda a família.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Avenida t 1</Address>
+        <StreetNumber>1</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714842/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714843/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714844/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714744/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714747/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714748/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714752/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714754/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714775/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714777/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714745/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714746/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714749/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714750/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714751/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714753/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714755/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714756/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714757/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714758/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714772/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714773/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714774/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714776/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714778/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714779/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714780/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714781/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714793/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714794/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714795/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714796/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714797/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714840/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714841/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714842/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714843/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714844/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714744/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714747/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714748/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714745/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714746/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714749/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714750/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714751/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714753/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714755/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714756/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714757/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714758/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714772/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714773/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714774/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714776/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714778/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714779/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714780/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714781/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714793/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714794/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714795/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714796/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714797/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714840/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714841/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714842/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714843/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714844/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714744/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714747/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714748/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714752/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714754/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714775/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028842/crop/714777/1240/960/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028841</ListingID>
+      <Title>Borges Landeiro Orient</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">570000</ListPrice>
+        <LivingArea unit="square metres">6</LivingArea>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">1</Garage>
+        <Description>Apartamento Exclusivo no Alto da Glória: 2 Quartos, Vista Panorâmica e Ventilação Privilegiada! Descubra o prazer de viver no Edifício Borges Landeiro Oriente, no prestigiado bairro Alto da Glória, em Goiânia. Este apartamento de 62 m² oferece o equilíbrio perfeito entre conforto, praticidade e uma localização estratégica. Desfrute da luminosidade natural e da brisa revigorante proporcionadas pela orientação nascente, que inunda cada canto deste imóvel no 19º andar (unidade 1902). A planta inteligentemente distribuída oferece sala, cozinha funcional, área de serviço, um banheiro social e 2 quartos, incluindo uma suíte elegante. Aproveite a privacidade e a vista aberta que só um andar alto pode proporcionar. Além disso, você terá uma vaga de garagem à sua disposição. Este apartamento quitado é a oportunidade ideal para quem busca um lar pronto para morar em uma região tranquila, com fácil acesso às principais vias da cidade e à conveniência do Shopping Flamboyant. Agende sua visita e apaixone-se por este refúgio urbano!</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua Fortaleza</Address>
+        <StreetNumber>07</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714726/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714727/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714716/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714714/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714732/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714736/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714734/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714735/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714713/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714730/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714731/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714733/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714717/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714721/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714729/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714728/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714715/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714719/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714722/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714724/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714726/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714727/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714716/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714714/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714732/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714736/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714731/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714733/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714717/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714721/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714729/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714728/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714715/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714719/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714722/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714724/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714726/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714727/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714716/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714714/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714732/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714736/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714734/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714735/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714713/1240/960/5/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028841/crop/714730/1240/960/5/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028835</ListingID>
+      <Title>Aquarela</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">460000</ListPrice>
+        <LivingArea unit="square metres">6</LivingArea>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Este apartamento de 65,50m² é perfeito para quem busca conforto e praticidade, oferecendo 2 quartos, sendo uma suíte completa com armário, cabeceira, painel de TV, ar split e bancada, além de um segundo quarto com guarda-roupa. A sala para dois ambientes é acolhedora e funcional, com sacada, painel de TV, mesa fixa, ar split, cortina e aparador. A cozinha é totalmente equipada com armários, fogão, forno e coifa, e a área de serviço também conta com armários. O imóvel dispõe ainda de 2 vagas de garagem. O condomínio oferece uma área de lazer completa, com piscinas, duas quadras de esportes, salão gourmet, salão de festas, churrasqueiras, playground, brinquedoteca, sauna, salão de jogos, academia, mercadinho, cinema e um amplo espaço de convivência para toda a família.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="QD">São Paulo</State>
+        <City>São Paulo</City>
+        <Neighborhood>Vila Alpes</Neighborhood>
+        <Address>Rua A13</Address>
+        <StreetNumber>13</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714400/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714399/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714398/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714401/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714402/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714405/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714407/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714410/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714414/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714403/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714404/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714406/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714408/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714409/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714412/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714413/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714422/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714411/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714415/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714416/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714433/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714417/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714419/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714420/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714421/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714423/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714424/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714425/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714426/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714427/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714428/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714430/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714431/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714432/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714434/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714435/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714436/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714400/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714399/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714398/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714401/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714402/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714405/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714404/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714406/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714408/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714409/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714412/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714413/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714422/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714411/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714415/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714416/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714433/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714417/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714419/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714420/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714421/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714423/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714424/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714425/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714426/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714427/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714428/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714430/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714431/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714432/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714434/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714435/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714436/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714400/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714399/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714398/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714401/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714402/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714405/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714407/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714410/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714414/1240/960/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028835/crop/714403/1240/960/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028827</ListingID>
+      <Title>Casa</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Home</PropertyType>
+        <ListPrice currency="BRL">2000000</ListPrice>
+        <LivingArea unit="square metres">542</LivingArea>
+        <Bathrooms>5</Bathrooms>
+        <Bedrooms>5</Bedrooms>
+        <Suites>2</Suites>
+        <Garage type="Parking Space">5</Garage>
+        <Description>Casa a venda no Setor Sul - proximo ao clube de engenharia e Avenida 136 Com 358 metros de terreno Diferancial do terreno: Terreno com dois acessos, de pedestre e de veículo, tando pela 132-C, como pela 89-D Localizada estrategicamente com acesso tanto pela Rua 89D quanto pela Rua 132C, a casa está próxima à movimentada Avenida 136, ao renomado Clube de Engenharia e a importantes instituições universitárias. A praticidade se estende à vasta gama de serviços essenciais ao seu redor, tornando o dia a dia mais fácil e agradável. Seja para residência ou para fins comerciais.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="QD">São Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua 89</Address>
+        <StreetNumber>89</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714260/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714261/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714262/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714266/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714265/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714263/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714264/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714255/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714253/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714254/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714256/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714257/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714258/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714259/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714260/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714261/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714262/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714266/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714265/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714263/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714256/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714257/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714258/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714259/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714260/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714261/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714262/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714266/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714265/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714263/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714264/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714255/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714253/1240/960/841/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028827/crop/714254/1240/960/841/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028825</ListingID>
+      <Title>Metropolitan Sidney</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Flat</PropertyType>
+        <ListPrice currency="BRL">600000</ListPrice>
+        <LivingArea unit="square metres">63197</LivingArea>
+        <Bathrooms>1</Bathrooms>
+        <Bedrooms>1</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">1</Garage>
+        <Description>Flat de 63,19 m^2 de área privativa não é apenas um imóvel, é uma tela em branco com upgrade! DIFERENCIAIS QUE VALORIZAM: ​Versatilidade Única: Possui uma Varanda Estendida que permite a conversão fácil e inteligente para um Flat de DOIS QUARTOS, maximizando seu potencial de uso ou de locação. ​Conforto Imediato: Conta com Climatização em TODOS os ambientes já instalada, e Cortina de Vidro na varanda, garantindo sofisticação e controle térmico. ​Localização Imbatível: Morar no Metropolitan Mall é ter conveniência, segurança e acesso imediato a lojas, gastronomia e serviços de alto padrão. ​Perfeito para executivos, investidores (alto potencial de rentabilidade) ou para quem busca a praticidade de um Flat com o espaço e a versatilidade de um apartamento.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Neighborhood>Jardim Goiás</Neighborhood>
+        <Address>Rua 52</Address>
+        <StreetNumber>52</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714229/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714230/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714232/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714215/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714216/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714217/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714218/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714221/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714222/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714223/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714224/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714225/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714226/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714227/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714228/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714229/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714230/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714232/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714215/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714216/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714217/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714224/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714225/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714226/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714227/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714228/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714229/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714230/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714232/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714215/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714216/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714217/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714218/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714221/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714222/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028825/crop/714223/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028824</ListingID>
+      <Title>Ares Marista</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">4350000</ListPrice>
+        <LivingArea unit="square metres">351</LivingArea>
+        <Bathrooms>5</Bathrooms>
+        <Bedrooms>4</Bedrooms>
+        <Suites>4</Suites>
+        <Garage type="Parking Space">4</Garage>
+        <Description>Cobertura Penthouse ARES MARISTA São 351 m² de puro privilégio, com ambientes amplos e integrados com acabamento sofisticado, onde sala de estar, jantar e varanda se abrem para uma vista definitiva . São 04 suítes generosas, todas pensadas para conforto e privacidade, incluindo um master suite com closet e banheiro com acabamento de alto padrão. No rooftop privativo, piscina exclusiva, o refúgio perfeito para lazer e confraternização com vista limpa da cidade. Posição solar nascente que privilegia iluminação natural e circulação fluida entre os espaços, com plantas que permitem flexibilidade para personalizar conforme seu estilo. Completa a unidade: 4 vagas de garagem. Um endereço que combina exclusividade, conforto e vista permanente, ideal para quem busca morar como em um resort particular, sem abrir mão da sofisticação urbana.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua 1141</Address>
+        <StreetNumber>1141</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714208/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714209/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714210/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714196/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714197/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714198/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714199/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714200/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714201/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714202/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714203/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714204/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714205/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714206/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714207/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714208/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714209/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714210/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714196/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714197/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714198/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714203/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714204/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714205/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714206/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714207/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714208/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714209/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714210/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714196/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714197/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714198/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714199/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714200/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714201/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028824/crop/714202/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028823</ListingID>
+      <Title>M Broadway</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">1750000</ListPrice>
+        <LivingArea unit="square metres">161</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Apartamento Duplex à Venda no M Broadway – Jardim Goiás, Goiânia | 161 m² | 3 Suítes + Home Office | Decorado por Arquiteto Descubra um dos apartamentos mais exclusivos do M Broadway, localizado no coração do Setor Jardim Goiás, em Goiânia. Este duplex de 161 m², totalmente decorado e mobiliado por arquiteto, combina sofisticação, funcionalidade e o melhor da vida urbana. Situado na Rua 70, apenas alguns passos do Shopping Flamboyant, este é o imóvel ideal para quem busca alto padrão, conforto e localização privilegiada. Destaques do Apartamento • 161 m² bem distribuídos em dois pavimentos • Duplex moderno, com ambientes integrados • 3 suítes espaçosas + home office, ideal para trabalho remoto • Churrasqueira a carvão na varanda – diferencial raro na região • 2 vagas de garagem + vaga para moto • Projeto 100% decorado, mobiliado e assinado por arquiteto • Acabamentos premium, iluminação planejada e marcenaria sob medida Perfeito para quem busca um imóvel pronto para morar com alto nível de personalização. Qualidade Construtiva do M Broadway O M Broadway é reconhecido pela sua arquitetura moderna, áreas comuns sofisticadas e padrão elevado de entrega: • Torre imponente com fachada contemporânea • Hall social decorado • Área de lazer completa • Academia equipada • Piscina adulto e infantil • Espaço gourmet e salão de festas • Segurança 24h e portaria com controle de acesso Um empreendimento pensado para moradores exigentes, que valorizam estética, conforto e segurança. Localização Premium – Jardim Goiás O bairro é um dos mais valorizados de Goiânia, reunindo comodidades essenciais, conveniências e estilo de vida urbano. A poucos metros de: • Shopping Flamboyant • Parque Flamboyant • Supermercados, farmácias e panificadoras • Restaurantes e cafés renomados • Academias, clínicas e serviços variados • Fácil acesso à Av. Jamel Cecílio e BR-153 • Colégios, centros comerciais e polos empresariais Morar aqui significa estar cercado pelo melhor que Goiânia oferece. Por que este duplex é especial? • Imóvel completo, decorado e pronto para entrar • Localização privilegiada no quadrante mais desejado do Jardim Goiás • Planta moderna, funcional e com excelente iluminação natural • Varanda gourmet com churrasqueira a carvão (diferencial competitivo) • Excelente para moradia ou investimento (alta liquidez e valorização) Quer mais informações ou agendar uma visita? Entre em contato e receba o portfólio completo de imóveis de alto padrão no Jardim Goiás.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Neighborhood>Jardim Goiás</Neighborhood>
+        <Address>Rua 70</Address>
+        <StreetNumber>70</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714183/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714184/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714185/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714163/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714164/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714165/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714166/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714167/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714168/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714169/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714170/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714171/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714172/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714173/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714174/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714175/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714176/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714177/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714178/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714179/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714180/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714181/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714182/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714183/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714184/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714185/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714163/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714164/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714165/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714170/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714171/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714172/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714173/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714174/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714175/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714176/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714177/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714178/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714179/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714180/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714181/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714182/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714183/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714184/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714185/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714163/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714164/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714165/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714166/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714167/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714168/1240/960/3/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028823/crop/714169/1240/960/3/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028822</ListingID>
+      <Title>Borges Landeiro Athenas</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">900000</ListPrice>
+        <LivingArea unit="square metres">139</LivingArea>
+        <Bathrooms>4</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>3</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Apartamento Garden à venda – Edifício Borges Landeiro Athenas – Setor Bueno – 3 suítes – 139 m² – 2 vagas Com 139,07 m² de área privativa, este apartamento garden oferece 3 suítes, lavabo, sala ampla para 2 ambientes, cozinha e área de serviço com ventilação natural. Possui ainda um garden privativo de 30 m², é totalmente mobiliado com armários planejados de alta qualidade, conta com 2 vagas paralelas, escaninho, posição nascente e esquadrias em alumínio. Andar baixo. O condomínio oferece área de lazer completa. Valor: R$ 900.000,00. Agende sua visita!</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Avenida t 13</Address>
+        <StreetNumber>13</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714155/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714157/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714162/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714097/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714085/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714092/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714106/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714118/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714086/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714140/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714158/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714146/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714153/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714149/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714100/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714156/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714090/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714131/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714083/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714096/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714084/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714105/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714101/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714112/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714148/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714161/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714091/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714095/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714088/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714087/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714111/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714103/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714108/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714114/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714129/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714119/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714123/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714128/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714130/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714133/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714135/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714137/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714141/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714144/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714147/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714150/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714152/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714155/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714157/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714162/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714097/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714085/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714092/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714158/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714146/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714153/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714149/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714100/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714156/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714090/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714131/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714083/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714096/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714084/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714105/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714101/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714112/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714148/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714161/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714091/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714095/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714088/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714087/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714111/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714103/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714108/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714114/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714129/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714119/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714123/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714128/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714130/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714133/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714135/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714137/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714141/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714144/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714147/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714150/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714152/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714155/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714157/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714162/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714097/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714085/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714092/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714106/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714118/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714086/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028822/crop/714140/1240/960/837/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028819</ListingID>
+      <Title>Borges Landeiro Plaza</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">750000</ListPrice>
+        <LivingArea unit="square metres">89</LivingArea>
+        <Bathrooms>3</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Apartamento à venda – Edifício Borges Landeiro Plaza (Bloco Málaga) – Alto da Glória – 3 suítes – 2 vagas Com 89 m², este apartamento oferece 3 suítes (sendo 2 do tipo americana), 2 banheiros, 1 lavabo, sala de jantar integrada à sala de TV, cozinha e área de serviço integradas, além de posição nascente com vista livre. O imóvel é completo em armários planejados e conta com 2 vagas de garagem no modelo gaveta. O condomínio oferece lazer completo: piscina adulta e infantil aquecida, academia espaçosa, salão de festas amplo, varanda gourmet com churrasqueira, quadra poliesportiva e parquinho. Valor: R$ 750.000,00. Agende sua visita!</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Avenida São João</Address>
+        <StreetNumber>288</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713988/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713989/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713991/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713982/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713976/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713974/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713971/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713973/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713978/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713970/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713972/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713987/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713979/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713975/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713980/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713981/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713983/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713984/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713985/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713986/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713988/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713989/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713991/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713982/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713976/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713974/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713972/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713987/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713979/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713975/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713980/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713981/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713983/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713984/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713985/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713986/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713988/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713989/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713991/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713982/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713976/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713974/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713971/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713973/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713978/1240/960/837/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028819/crop/713970/1240/960/837/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028816</ListingID>
+      <Title>Saint Denis</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">540000</ListPrice>
+        <LivingArea unit="square metres">9597</LivingArea>
+        <Bathrooms>5</Bathrooms>
+        <Bedrooms>3</Bedrooms>
+        <Suites>2</Suites>
+        <Garage type="Parking Space">2</Garage>
+        <Description>Apartamento 3 quartos no Setor Oeste. Apartamento com 95 m² privativos, sendo distribuídos em 3 quartos, 2 suítes, 2 banheiros e 1 lavabo, cozinha, área de serviço, sala para 2 ambientes, e sacada integrada. Ainda dispõe de 2 vagas de garagem, escaninho e vista poente e definitiva. O edifício conta com um salão de festas, espaço gourmet com churrasqueira à carvão, playground, piscina adulto e infantil. Portaria 24h e portão eletrônico. Venha morar no melhor e mais aconchegante bairro de Goiânia, o Setor Oeste. No qual, em poucos metros encontram-se centros comerciais, hospitais, escolas, supermercados, praças, bancos e farmácias. Ideal para famílias que buscam conforto, praticidade, bem-estar e segurança.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Address>Rua 5</Address>
+        <StreetNumber>5</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713956/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713957/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713958/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713934/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713935/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713936/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713937/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713938/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713939/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713940/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713941/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713942/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713943/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713944/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713945/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713946/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713947/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713948/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713949/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713950/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713951/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713952/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713953/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713954/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713955/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713956/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713957/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713958/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713934/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713935/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713936/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713941/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713942/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713943/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713944/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713945/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713946/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713947/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713948/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713949/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713950/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713951/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713952/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713953/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713954/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713955/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713956/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713957/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713958/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713934/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713935/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713936/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713937/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713938/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713939/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028816/crop/713940/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    <Listing>
+      <ListingID>U-0028815</ListingID>
+      <Title>Park View</Title>
+      <TransactionType>For Sale</TransactionType>
+      <Details>
+        <PropertyType>Residential / Apartment</PropertyType>
+        <ListPrice currency="BRL">390000</ListPrice>
+        <LivingArea unit="square metres">62</LivingArea>
+        <Bathrooms>2</Bathrooms>
+        <Bedrooms>2</Bedrooms>
+        <Suites>1</Suites>
+        <Garage type="Parking Space">1</Garage>
+        <Description>Descubra seu novo lar no Jardim Atlântico! Este apartamento de 62 m² combina conforto, praticidade e uma excelente localização. São 2 quartos, sendo 1 suíte, com posição solar nascente, garantindo ambientes mais iluminados e agradáveis ao longo do dia. Localizado em andar médio, oferece também uma vista livre que traz ainda mais sensação de amplitude e privacidade. O condomínio conta com uma área de lazer completa para você aproveitar o melhor da vida: piscina, espaço gourmet, salão de festas e mercado autônomo — tudo pensado para facilitar sua rotina. Além disso, o imóvel possui 1 vaga de garagem. Um apartamento perfeito para quem busca qualidade de vida, bem-estar e conveniência no Jardim Atlântico.</Description>
+        </Details>
+      <Location displayAddress="All">
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="SP">Sao Paulo</State>
+        <City>São Paulo</City>
+        <Neighborhood>Jardim Atlântico</Neighborhood>
+        <Address>Rua de Itapoã</Address>
+        <StreetNumber>345</StreetNumber>
+        <Complement>1</Complement>
+        </Location>
+      <Media>
+        <Item medium="image" primary="true">/</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713854/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713855/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713856/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713842/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713843/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713844/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713845/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713846/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713847/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713848/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713849/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713850/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713851/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713852/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713853/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713854/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713855/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713856/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713842/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713843/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713844/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713849/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713850/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713851/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713852/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713853/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713854/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713855/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713856/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713842/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713843/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713844/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713845/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713846/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713847/1240/960/602/foto.jpg</Item>
+        <Item medium="image">https://cdn.urbs.com.br//imgCache/avu/U-0028815/crop/713848/1240/960/602/foto.jpg</Item>
+        </Media>
+      <ContactInfo>
+        <Name>Imobiliaria</Name>
+        <Email>contato@imobiliaria.com.br</Email>
+        <Website>http://www.imobiliaria.com.br</Website>
+        <Telephone>(11) 0000-0000</Telephone>
+        </ContactInfo>
+      </Listing>
+    </Listings>
+  </ListingDataFeed>
